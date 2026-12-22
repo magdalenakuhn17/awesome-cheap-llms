@@ -91,6 +91,7 @@ A key cost driver is the amount of input tokens (user prompt + context) and outp
 ### Tools & frameworks 
 * [LLMLingua](https://github.com/microsoft/LLMLingua) Prompt compression tool from Microsoft that reduces input token count by summarizing or rewriting prompts with minimal quality loss.
 * [ShortGPT](https://github.com/RayVentura/ShortGPT) – Experimental AI framework for automating short/video content creation via LLM‑driven scripts, voiceovers, captions, and token‑efficient prompting.
+* [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) – Local Rust CLI that compresses prompts/context, estimates tokens, dedupes logs, compacts JSON, and summarizes long chats before sending, so usage limits and token costs go further. Zero dependencies, no network, MIT (`cargo install claude-limit-saver`).
 ### Blog posts & courses
 * [General Tips for Designing Prompts | Prompt Engineering Guide](https://www.promptingguide.ai/introduction/tips)
 * :speaking_head: call-for-contributions :speaking_head: 
